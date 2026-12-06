@@ -47,7 +47,7 @@ jobs:
           # can `git show` package.json at both the base and head commits.
           fetch-depth: ${{ github.event_name == 'pull_request' && 0 || 1 }}
 
-      - uses: actions/setup-node@60edb5dd545a775178f52524783378180af0d1f8 # v4.0.2
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ matrix.node-version }}
           cache: npm
