@@ -28,3 +28,12 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # docker was simply left out when grouping was added for npm and github-actions;
+    # there was no deliberate reason to keep it ungrouped (#732).
+    groups:
+      dependencies:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
