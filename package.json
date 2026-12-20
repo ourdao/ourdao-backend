@@ -57,7 +57,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^20.14.0",
+    "@types/node": "^26.6.12",
     "@types/pg": "^8.11.10",
     "@vitest/coverage-v8": "^4.1.12",
     "better-npm-audit": "^4.2.2",
