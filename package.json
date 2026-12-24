@@ -31,6 +31,7 @@
     "audit:npm": "better-npm-audit audit --level high --require-notes --require-expiry",
     "audit:schema-drift": "tsx scripts/audit-schema-drift.ts",
     "check:migrations": "tsx scripts/check-sequential-migrations.ts",
+    "test:smoke": "vitest run test/soroban-rpc-smoke.test.ts",
     "clean:test-schemas": "tsx scripts/clean-test-schemas.ts"
   },
   "dependencies": {
